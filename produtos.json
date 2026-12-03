@@ -70,6 +70,20 @@
   "imagem": "assets/produtos/kingston-ecc-8gb-ktd-pe316elv-1.jpg"
  },
  {
+  "id": "RAM-004",
+  "slug": "smart-notebook-ddr3-3gb-2gb-1gb",
+  "titulo": "Memória RAM Notebook SMART 3GB (2GB + 1GB) DDR3 1333MHz SO-DIMM PC3-10600S",
+  "categoria": "Memórias",
+  "marca": "SMART",
+  "modelo": "SH564568FH8NWPHSFR",
+  "part_number": "SH564568FH8NWPHSFR / SH564288FH8NWPHSFR",
+  "preco": 60,
+  "url_olx": "https://www.olx.com.br/vi/1558269578",
+  "url_ml": null,
+  "origem": "olx/anuncios/2026-12-03-smart-notebook-ddr3-3gb-2gb-1gb",
+  "imagem": "assets/produtos/smart-notebook-ddr3-3gb-2gb-1gb-1.jpg"
+ },
+ {
   "id": "2026-11-23-hd-seagate-constellation-es3-1tb",
   "slug": "hd-seagate-constellation-es3-1tb",
   "titulo": "HD 1TB Seagate Constellation ES.3 SATA 7200RPM Servidor Dell ST1000NM0033 com Gaveta",
@@ -189,7 +203,7 @@
   "marca": "Cisco",
   "modelo": "SF200-24",
   "part_number": "SF200-24",
-  "preco": 300,
+  "preco": 280,
   "url_olx": "https://www.olx.com.br/vi/1558235989",
   "url_ml": "https://produto.mercadolivre.com.br/MLB-5433871501",
   "origem": "olx/anuncios/2026-12-03-cisco-sf200-24-switch",

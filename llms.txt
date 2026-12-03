@@ -9,6 +9,7 @@
 - [Memória RAM 8GB DDR3 1600MHz Kingston HyperX Fury Black 2x4GB Desktop](https://usadosetec.com.br/produto/hyperx-fury-preta-2x4gb.html): R$ 140, usado
 - [Memória RAM 8GB DDR3 1600MHz Kingston HyperX Fury Blue 2x4GB Desktop](https://usadosetec.com.br/produto/hyperx-fury-azul-2x4gb.html): R$ 140, usado
 - [Memória RAM 8GB DDR3L 1600MHz ECC Unbuffered UDIMM Servidor Kingston](https://usadosetec.com.br/produto/kingston-ecc-8gb-ktd-pe316elv.html): R$ 180, usado
+- [Memória RAM Notebook SMART 3GB (2GB + 1GB) DDR3 1333MHz SO-DIMM PC3-10600S](https://usadosetec.com.br/produto/smart-notebook-ddr3-3gb-2gb-1gb.html): R$ 60, usado
 - [HD 1TB Seagate Constellation ES.3 SATA 7200RPM Servidor Dell ST1000NM0033 com Gaveta](https://usadosetec.com.br/produto/hd-seagate-constellation-es3-1tb.html): R$ 200, usado
 - [Controladora RAID Dell PERC H200 SAS 6Gb 8 Portas PCIe x8 Servidor HBA](https://usadosetec.com.br/produto/controladora-dell-perc-h200.html): R$ 280, usado
 - [Dissipador Dell PowerEdge T110 com Parafusos de Mola Processador Servidor](https://usadosetec.com.br/produto/dissipador-dell-poweredge-t110.html): R$ 80, usado
@@ -17,7 +18,7 @@
 - [Dissipador Cooler CPU HP Compaq 6200 6300 8200 8300 Elite SFF LGA1155](https://usadosetec.com.br/produto/dissipador-hp-628553-001.html): R$ 60, usado
 - [Firewall Cisco ASA 5505](https://usadosetec.com.br/produto/firewall-cisco-asa-5505.html): R$ 340, usado
 - [Roteador 8 Portas TP-Link TL-R860 com Fio 10/100Mbps na Caixa com Fonte e Manual](https://usadosetec.com.br/produto/roteador-tp-link-tl-r860.html): R$ 80, usado
-- [Switch Cisco SF200-24 24 Portas 10/100 Gerenciável com 2 Portas Gigabit Combo](https://usadosetec.com.br/produto/switch-cisco-sf200-24.html): R$ 300, usado
+- [Switch Cisco SF200-24 24 Portas 10/100 Gerenciável com 2 Portas Gigabit Combo](https://usadosetec.com.br/produto/switch-cisco-sf200-24.html): R$ 280, usado
 
 ## Contato
 
