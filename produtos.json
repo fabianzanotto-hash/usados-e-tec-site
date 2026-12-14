@@ -56,20 +56,6 @@
   "imagem": "assets/produtos/hyperx-fury-azul-2x4gb-1.jpg"
  },
  {
-  "id": "RAM-005",
-  "slug": "kingston-ecc-8gb-ktd-pe316elv",
-  "titulo": "Memória RAM 8GB DDR3L 1600MHz ECC Unbuffered UDIMM Servidor Kingston",
-  "categoria": "Memórias",
-  "marca": "Kingston",
-  "modelo": "KTD-PE316ELV/8G",
-  "part_number": "KTD-PE316ELV/8G",
-  "preco": 160,
-  "url_olx": "https://www.olx.com.br/vi/1551113189",
-  "url_ml": null,
-  "origem": "olx/anuncios/2026-10-19-kingston-ecc-8gb-ktd-pe316elv",
-  "imagem": "assets/produtos/kingston-ecc-8gb-ktd-pe316elv-1.jpg"
- },
- {
   "id": "RAM-004",
   "slug": "smart-notebook-ddr3-3gb-2gb-1gb",
   "titulo": "Memória RAM Notebook SMART 3GB (2GB + 1GB) DDR3 1333MHz SO-DIMM PC3-10600S",
