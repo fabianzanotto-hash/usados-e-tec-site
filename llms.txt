@@ -17,7 +17,7 @@
 - [Placa Controladora RAID Dell PERC H200 SAS HBA LSI 9211-8i 8 Portas PCIe Servidor](https://usadosetec.com.br/produto/controladora-dell-perc-h200.html): R$ 280, usado
 - [Placa Controladora RAID Dell SAS 6/iR UCS-61 JW063 PERC 6/iR 8 Portas PCIe Servidor](https://usadosetec.com.br/produto/dell-sas-6ir-ucs-61.html): R$ 350, usado
 - [Dissipador Cooler CPU HP Compaq 6200 6300 8200 8300 Elite SFF LGA1155](https://usadosetec.com.br/produto/dissipador-hp-628553-001.html): R$ 60, usado
-- [PC Gamer FX-6300 AMD 8GB Radeon HD 6870 HD 500GB RGB](https://usadosetec.com.br/produto/pc-gamer-amd-fx-6300.html): R$ 950, usado
+- [PC Gamer FX-6300 AMD 8GB Radeon HD 6870 HD 500GB RGB](https://usadosetec.com.br/produto/pc-gamer-amd-fx-6300.html): R$ 650, usado
 - [Firewall Cisco ASA 5505](https://usadosetec.com.br/produto/firewall-cisco-asa-5505.html): R$ 280, usado
 - [Roteador 8 Portas TP-Link TL-R860 com Fio 10/100Mbps na Caixa com Fonte e Manual](https://usadosetec.com.br/produto/roteador-tp-link-tl-r860.html): R$ 80, usado
 - [Switch Cisco SF200-24 24 Portas 10/100 Gerenciável com 2 Portas Gigabit Combo](https://usadosetec.com.br/produto/switch-cisco-sf200-24.html): R$ 280, usado
