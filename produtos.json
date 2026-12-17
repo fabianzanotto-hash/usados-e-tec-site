@@ -98,6 +98,20 @@
   "imagem": "assets/produtos/hd-seagate-constellation-es3-1tb-1.jpg"
  },
  {
+  "id": "2026-12-17-hd-dell-wd1003fbyx-1tb-lote-2",
+  "slug": "hd-dell-wd1003fbyx-1tb-lote-2",
+  "titulo": "Lote 2 HD 1TB Dell WD1003FBYX-18Y7B0 SATA 7200RPM Enterprise com Gaveta",
+  "categoria": "Armazenamento",
+  "marca": "Dell",
+  "modelo": "WD1003FBYX-18Y7B0",
+  "part_number": "0V8FCR",
+  "preco": 360,
+  "url_olx": "https://www.olx.com.br/vi/1561702706",
+  "url_ml": "https://produto.mercadolivre.com.br/MLB-8175270048",
+  "origem": "olx/anuncios/2026-12-17-hd-dell-wd1003fbyx-1tb-lote-2",
+  "imagem": "assets/produtos/hd-dell-wd1003fbyx-1tb-lote-2-1.jpg"
+ },
+ {
   "id": "REF-001",
   "slug": "dissipador-dell-poweredge-t110",
   "titulo": "Cooler Dissipador Dell PowerEdge T110 com Parafusos de Mola Processador Servidor",
