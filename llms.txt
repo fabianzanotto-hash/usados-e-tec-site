@@ -23,6 +23,10 @@
 - [Roteador 8 Portas TP-Link TL-R860 com Fio 10/100Mbps na Caixa com Fonte e Manual](https://usadosetec.com.br/produto/roteador-tp-link-tl-r860.html): R$ 80, usado
 - [Switch Cisco SF200-24 24 Portas 10/100 Gerenciável com 2 Portas Gigabit Combo](https://usadosetec.com.br/produto/switch-cisco-sf200-24.html): R$ 280, usado
 
+## Guias
+
+- [Cinema em casa com PC velho — passo a passo no Windows (guia escrito)](https://usadosetec.com.br/guia/cinema-em-casa-windows.html)
+
 ## Contato
 
 - E-mail: usadosetec@gmail.com

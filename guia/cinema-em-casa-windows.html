@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#062d57">
+<title>Cinema em casa com PC velho — passo a passo no Windows (guia escrito) | Usados e Tec</title>
+<meta name="description" content="Cinema em casa com PC velho — passo a passo no Windows (guia escrito). Guia gratuito, passo a passo, em linguagem simples.">
+<link rel="canonical" href="https://usadosetec.com.br/guia/cinema-em-casa-windows.html">
+<link rel="icon" href="../assets/logo.png"><link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="topline">Usados informática · Porto Alegre, RS · Somente envio</div>
+<header><a class="brand" href="../index.html" aria-label="Usados e Tec, início"><img src="../assets/logo.png" alt="Logo Usados e Tec"><span>Usados <b>e Tec</b></span></a><nav aria-label="Principal"><a href="../index.html#catalogo">Catálogo</a><a href="../index.html#como-comprar">Como comprar</a><a href="../index.html#contato" class="nav-contact">Fale com a loja <span aria-hidden="true">↗</span></a></nav></header>
+<main class="product-page guia">
+<h1>Cinema em casa com PC velho — passo a passo no Windows (guia escrito)</h1>
+<p><strong>Aviso:</strong> os nomes de menus e botões podem aparecer um pouco diferentes na sua tela, porque o programa e o Windows mudam de versão. Siga pela ideia, e se algo não for igual, procure o item parecido.</p>
+<p><strong>O que você vai ter no final:</strong> um computador antigo guardando seus filmes, séries e músicas, que você assiste na TV, no celular ou em outro computador da sua casa. O programa é gratuito (Jellyfin). Site oficial: <a href="https://jellyfin.org" rel="noopener">https://jellyfin.org</a></p>
+<h2>Antes de começar (vídeo 1)</h2>
+<ul>
+<li>Memória (RAM): o recomendado é pelo menos 8 GB para uso médio. O programa roda em computador mais simples, mas vídeo pesado pode engasgar. No Windows 11 convém ter mais memória.</li>
+<li>Espaço em disco: reserve espaço para os filmes. O programa em si pede um disco SSD (mais rápido) de pelo menos 100 GB para o Windows, o programa e os arquivos temporários; no Windows 11 convém ainda mais espaço. Os filmes podem ficar num disco comum (HD) ou externo.</li>
+<li>O computador e a TV/celular precisam estar na mesma rede da casa (o mesmo roteador/Wi-Fi). Deixe o computador ligado quando quiser assistir. (dica nossa, não consta na documentação oficial)</li>
+<li>(dica nossa) Junte seus filmes numa pasta só, num lugar fácil de achar. Se puder, tenha uma cópia dos arquivos em outro disco: o backup do programa NÃO guarda seus filmes.</li>
+</ul>
+<h2>Passo 1 — Instalar (vídeo 2)</h2>
+<ol>
+<li>Abra o site oficial <a href="https://jellyfin.org/downloads" rel="noopener">https://jellyfin.org/downloads</a> e escolha Windows. (Cuidado com sites parecidos: use só o endereço oficial.)</li>
+<li>Baixe o instalador e abra o arquivo.</li>
+<li>Siga as telas até o fim. Se aparecer a opção de instalar como serviço, deixe de lado: o guia oficial não recomenda.</li>
+<li>Ao terminar, o programa deve estar rodando. Se o Windows perguntar se permite o programa acessar a rede (aviso do firewall), escolha permitir para redes privadas; sem isso o celular e a TV podem não conseguir conectar. (dica nossa, não consta na documentação oficial)</li>
+</ol>
+<h2>Passo 2 — Descobrir o endereço do computador e abrir no navegador (vídeo 3)</h2>
+<ol>
+<li>Abra Configurações &gt; Rede e internet. Escolha a conexão que você usa: Wi-Fi ou Ethernet (cabo).</li>
+<li>Procure o &quot;endereço IPv4&quot;: é um número parecido com 192.168.0.15. Anote. Atalho: clique no ícone de informações (Propriedades) ao lado da rede conectada. Este é o número do computador onde o programa está instalado, não o do celular ou da TV.</li>
+</ol>
+<p>   (dica nossa) Esse número pode mudar se o roteador ou o computador forem reiniciados; se o endereço parar de abrir, repita este passo.</p>
+<ol>
+<li>No navegador do próprio computador ou de outro aparelho da casa, digite na barra de endereço (onde se escreve o site): <a href="http://SEU-NÚMERO:8096" rel="noopener">http://SEU-NÚMERO:8096</a> (exemplo fictício: <a href="http://192.168.0.15:8096" rel="noopener">http://192.168.0.15:8096</a>). Troque SEU-NÚMERO pelo número anotado e mantenha os dois-pontos e o 8096 (a &quot;porta&quot;, a entrada do programa).</li>
+<li>Se abrir a tela de configuração, deu certo. Se não abrir: confira se o programa está rodando (ícone perto do relógio), se digitou o número certo e se o aparelho está na mesma rede.</li>
+</ol>
+<h2>Passo 3 — Configurar o programa (vídeo 4)</h2>
+<p>Ao abrir pela primeira vez, a tela de configuração (&quot;assistente&quot;) passa por estas etapas, na ordem. Em cada uma, clique em &quot;Próximo&quot; para avançar:</p>
+<ol>
+<li>Idioma: escolha português (vale só para essa tela de configuração).</li>
+<li>Conta de administrador: crie usuário e uma senha forte (longa e só sua). (dica nossa) Anote a senha num lugar seguro.</li>
+<li>Bibliotecas (onde ficam seus filmes): você pode pular agora clicando em &quot;Próximo&quot; sem adicionar nada, e fazer no Passo 4. Se preferir fazer agora, é o mesmo procedimento do Passo 4.</li>
+<li>Idioma preferido dos dados (nome e sinopse dos filmes): escolha português e o país. Vale para o servidor todo; dá para mudar por biblioteca depois.</li>
+<li>Rede (última etapa): o assistente mostra duas opções. O guia oficial recomenda deixar ligada a &quot;permitir acesso remoto a este servidor&quot; para a maioria das pessoas. Já o &quot;mapeamento automático de porta&quot; deve ficar DESLIGADO: o guia oficial recomenda desligar, a não ser que você precise, porque usa um recurso do roteador (UPnP) com fama de problema de segurança. Não é preciso expor o cinema à internet.</li>
+<li>Fim: o assistente termina e leva à tela de login; entre com o usuário e a senha criados na etapa 2.</li>
+</ol>
+<p>   (dica nossa) Se você já passou do assistente sem conferir a rede, dá para rever depois no painel do administrador, no menu de Rede.</p>
+<h2>Passo 4 — Colocar seus filmes (vídeo 5)</h2>
+<ol>
+<li>Organize assim: uma pasta para cada filme, com o nome e o ano entre parênteses, e o arquivo de vídeo com o mesmo nome da pasta. Exemplo fictício: pasta &quot;Filme Exemplo (2019)&quot;, arquivo &quot;Filme Exemplo (2019).mp4&quot;. O formato oficial é &quot;Nome do Filme (ano) [id]&quot;; o ano e o id (código do filme em sites como IMDb/TMDb) são opcionais, mas ajudam o programa a achar o filme certo. Para leigo, use só nome e ano. Não deixe vários filmes soltos na mesma pasta. Depois que o programa ler a pasta, não mude nomes à toa.</li>
+<li>No programa aberto no navegador, entre com a conta de administrador, abra o menu (três riscos no canto superior) e clique em Administração &gt; Painel. No menu da esquerda, vá em Servidor &gt; Bibliotecas e clique em &quot;Adicionar biblioteca de mídia&quot;.</li>
+</ol>
+<p>   Na janelinha: no campo &quot;Tipo de conteúdo&quot; escolha &quot;Filmes&quot; (em inglês, Movies); em &quot;Nome de exibição&quot; escreva um nome (ex.: Filmes); clique no &quot;+&quot; para escolher a pasta onde estão os filmes e confirme.</p>
+<ol>
+<li>Espere a barra de progresso terminar: o programa vai buscar capas e descrições.</li>
+<li>Séries e músicas usam o mesmo caminho do painel (tipos &quot;Séries&quot; e &quot;Músicas&quot;), mas o jeito de nomear pastas e arquivos é diferente do de filmes (séries têm pastas de temporada). Não valem as regras acima: consulte jellyfin.org/docs antes.</li>
+<li>Depois, abra a tela inicial do programa e veja se os filmes apareceram com capa. Se a pasta não aparecer na hora de escolher, pode ser problema de permissão do Windows na pasta. (fonte: assistente oficial)</li>
+</ol>
+<h2>Passo 5 — Assistir na TV e no celular (vídeo 6)</h2>
+<ol>
+<li>O site oficial lista os aplicativos para celular (Android, iOS) e para vários modelos de TV (Android TV/Fire TV, Roku, LG, Samsung, Xbox). Apple TV não está na lista oficial. Instale o do seu aparelho a partir do site oficial.</li>
+<li>No aplicativo, informe o endereço do computador (passo 2) com a porta 8096 e entre com a sua conta.</li>
+<li>A busca automática de servidor só funciona dentro da rede da sua casa (o aparelho e o computador na mesma rede).</li>
+</ol>
+<h2>Cuidados (vídeo 7)</h2>
+<ol>
+<li>Não abra o seu cinema para a internet. O guia oficial diz que abrir porta direto para fora é inseguro.</li>
+<li>Senha forte no administrador.</li>
+<li>Para atualizar: baixe o instalador novo no site oficial, feche o programa pelo ícone na área de notificação (perto do relógio) e rode o instalador; a versão nova instala por cima da antiga.</li>
+<li>Backup: no painel do administrador, na aba &quot;Backups&quot; &gt; &quot;Criar backup&quot;, dá para guardar o banco de dados do programa (contas, o que você já assistiu), as capas/descrições e as legendas, mas NÃO os seus filmes. O recurso existe a partir da versão 10.11. Exige pelo menos 5 GB livres. Para restaurar, use a mesma aba. Faça cópia dos filmes à parte.</li>
+<li>Se o computador for muito antigo, vídeos pesados podem travar: teste com um filme antes de montar tudo.</li>
+</ol>
+<h2>Fontes</h2>
+<p>jellyfin.org/docs: installation/windows, administration/hardware-selection, server/media/movies, post-install/setup-wizard, server/libraries, post-install/networking, administration/backup-and-restore; jellyfin.org/downloads/clients; Microsoft Support: &quot;Find your IP address in Windows&quot;.</p>
+<p>Texto escrito com ajuda de inteligência artificial; vídeos com apresentador virtual (IA). Loja: Usados e Tec — usadosetec.com.br</p>
+<p><a class="button primary" href="../index.html#catalogo">Ver o catálogo da loja</a></p>
+</main>
+<footer><a class="footer-brand" href="../index.html">Usados <b>e Tec</b></a><p>Memórias · Peças · Equipamentos de rede</p><span>© 2026 Usados e Tec</span></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5e676a145c743309e4f55a06cd865bd"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
