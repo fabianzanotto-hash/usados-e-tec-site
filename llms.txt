@@ -26,6 +26,7 @@
 ## Guias
 
 - [Cinema em casa com PC velho — passo a passo no Windows (guia escrito)](https://usadosetec.com.br/guia/cinema-em-casa-windows.html)
+- [Essa memória serve na minha placa? Como ler a etiqueta da memória de servidor](https://usadosetec.com.br/guia/memoria-de-servidor-letra-da-etiqueta.html)
 
 ## Contato
 
